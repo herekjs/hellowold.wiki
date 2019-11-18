@@ -1,2 +1,2 @@
-###도움말
-*[프로젝트](www.naver.com)
+### 도움말
+* [프로젝트](www.naver.com)
